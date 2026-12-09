@@ -1,0 +1,280 @@
+
+/* General website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFF5E6;
+    color: #302522;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+    background-color: #B8D8EB;
+    color: #8B1E2D;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 0;
+}
+
+header p {
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* Horizontal navigation bar */
+
+nav {
+    background-color: #8B1E2D;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav > ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    position: relative;
+}
+
+nav a {
+    display: block;
+    color: #FFF5E6;
+    text-decoration: none;
+    padding: 16px 30px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #B8D8EB;
+    color: #8B1E2D;
+}
+
+/* Dropdown menus */
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: #8B1E2D;
+    min-width: 200px;
+    z-index: 10;
+}
+
+nav li:hover > .dropdown,
+nav li:focus-within > .dropdown {
+    display: block;
+}
+
+/* Home page welcome section */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #FFF5E6;
+}
+
+h2 {
+    color: #8B1E2D;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #8B1E2D;
+    color: #FFF5E6;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #B8D8EB;
+    color: #8B1E2D;
+}
+
+/* Content sections */
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #B8D8EB;
+    border-radius: 12px;
+}
+
+/* Pizza images and hover effects */
+
+.pizza-gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.pizza-gallery img {
+    width: 42%;
+    height: 280px;
+    object-fit: cover;
+    border: 5px solid #FFF5E6;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.pizza-gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Menu table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: #FFF5E6;
+}
+
+th, td {
+    border: 1px solid #8B1E2D;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #8B1E2D;
+    color: #FFF5E6;
+}
+
+/* Contact form */
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #FFF5E6;
+    border-radius: 10px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #8B1E2D;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #8B1E2D;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #8B1E2D;
+    color: #FFF5E6;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #B8D8EB;
+    color: #8B1E2D;
+}
+
+/* Footer */
+
+footer {
+    background-color: #8B1E2D;
+    color: #FFF5E6;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive website for smaller screens */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav > ul {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 12px 15px;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .pizza-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pizza-gallery img {
+        width: 100%;
+        height: auto;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
+/* Contact form validation message */
+
+#formMessage {
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #B8D8EB;
+    border-color: #8B1E2D;
+}
